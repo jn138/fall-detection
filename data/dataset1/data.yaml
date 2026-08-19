@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['fall', 'no-fall']
+
+roboflow:
+  workspace: falldetection-e1wuj
+  project: fall-detection-qyulz
+  version: 7
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/falldetection-e1wuj/fall-detection-qyulz/dataset/7
