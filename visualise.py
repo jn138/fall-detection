@@ -7,11 +7,9 @@ from ultralytics import YOLO
 # Configuration
 # ============================================================
 
-MODEL_PATH = (
-  Path("runs") / "pose" / "runs" / "pose" / "fall_pose-4" / "weights" /
-  "best.pt")
+MODEL_PATH = (Path("runs") / "pose" / "fall_pose" / "weights" / "best.pt")
 
-DATASET_NAME = "dataset1_keypoints"
+DATASET_NAME = "dataset1"
 
 IMAGE_DIR = (Path("data") / DATASET_NAME / "test" / "images")
 

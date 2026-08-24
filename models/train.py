@@ -17,7 +17,7 @@ class TrainingModel:
     image_size,
     batch_size,
   ):
-    self.dataset = PROJECT_ROOT / "data" / f"{base_dataset_name}_keypoints"
+    self.dataset = PROJECT_ROOT / "data" / base_dataset_name
     self.data_yaml = (f"{self.dataset}/data.yaml")
     self.pose_model = YOLO(model)
     self.device = device

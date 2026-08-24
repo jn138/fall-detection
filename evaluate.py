@@ -1,11 +1,9 @@
 from pathlib import Path
 from ultralytics import YOLO
 
-MODEL_PATH = (
-  Path("runs") / "pose" / "runs" / "pose" / "fall_pose-4" / "weights" /
-  "best.pt")
+MODEL_PATH = (Path("runs") / "pose" / "fall_pose" / "weights" / "best.pt")
 
-DATA_YAML = (Path("data") / "dataset1_keypoints" / "data.yaml")
+DATA_YAML = (Path("data") / "dataset1" / "data.yaml")
 
 DEVICE = "mps"
 
